@@ -1,1 +1,0 @@
-{"name":"PWA name","short_name":"PWA short","description":"PWA description","start_url":"/PWA-experiment/","display":"standalone","background_color":"#333","theme_color":"#ccc","lang":"en","scope":"/PWA-experiment/","icons":[{"src":"pwa-192x192.png","sizes":"192x192","type":"image/png"},{"src":"pwa-512x512.png","sizes":"512x512","type":"image/png"}]}
