@@ -4,8 +4,8 @@
   "description": "PWA description",
   "start_url": "/PWA-experiment/",
   "display": "standalone",
-  "background_color": "#333",
-  "theme_color": "#ccc",
+  "background_color": "#1b191f",
+  "theme_color": "#1b191f",
   "lang": "en",
   "scope": "/PWA-experiment/",
   "icons": [
